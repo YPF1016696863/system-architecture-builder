@@ -1,0 +1,26 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+.cache/
+
+# Node / package manager artifacts
+node_modules/
+dist/
+build/
+coverage/
+
+# Python local artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+

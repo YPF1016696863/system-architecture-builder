@@ -1,0 +1,7 @@
+interface:
+  display_name: "System Architecture Builder / 系统架构搭建"
+  short_description: "系统架构先行，代码实现后置"
+  default_prompt: "使用 $system-architecture-builder，把新项目从想法梳理到实现准备完成；在架构准备通过前不要写业务代码。"
+
+policy:
+  allow_implicit_invocation: true
